@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_lbist_v2_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="lbist_pkg" />
+            <top_module name="tb_lbist_v2" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="600.000 ns"></ZoomEndTime>
+      <Cursor1Time time="90.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="180"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="30" />
+   <wvobject fp_name="/tb_lbist_v2/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/num_patterns" type="array">
+      <obj_property name="ElementShortName">num_patterns[15:0]</obj_property>
+      <obj_property name="ObjectShortName">num_patterns[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/toggle_thr" type="array">
+      <obj_property name="ElementShortName">toggle_thr[8:0]</obj_property>
+      <obj_property name="ObjectShortName">toggle_thr[8:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fault_en" type="logic">
+      <obj_property name="ElementShortName">fault_en</obj_property>
+      <obj_property name="ObjectShortName">fault_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fault_chain_sel" type="array">
+      <obj_property name="ElementShortName">fault_chain_sel[2:0]</obj_property>
+      <obj_property name="ObjectShortName">fault_chain_sel[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fault_sa" type="logic">
+      <obj_property name="ElementShortName">fault_sa</obj_property>
+      <obj_property name="ObjectShortName">fault_sa</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/golden_sig_in" type="array">
+      <obj_property name="ElementShortName">golden_sig_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">golden_sig_in[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fc_clear" type="logic">
+      <obj_property name="ElementShortName">fc_clear</obj_property>
+      <obj_property name="ObjectShortName">fc_clear</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/signature" type="array">
+      <obj_property name="ElementShortName">signature[31:0]</obj_property>
+      <obj_property name="ObjectShortName">signature[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fault_detected" type="logic">
+      <obj_property name="ElementShortName">fault_detected</obj_property>
+      <obj_property name="ObjectShortName">fault_detected</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/fault_coverage" type="array">
+      <obj_property name="ElementShortName">fault_coverage[6:0]</obj_property>
+      <obj_property name="ObjectShortName">fault_coverage[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/faults_injected" type="array">
+      <obj_property name="ElementShortName">faults_injected[15:0]</obj_property>
+      <obj_property name="ObjectShortName">faults_injected[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/faults_detected" type="array">
+      <obj_property name="ElementShortName">faults_detected[15:0]</obj_property>
+      <obj_property name="ObjectShortName">faults_detected[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/in_toggle_cnt" type="array">
+      <obj_property name="ElementShortName">in_toggle_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">in_toggle_cnt[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/shift_cycle_cnt" type="array">
+      <obj_property name="ElementShortName">shift_cycle_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">shift_cycle_cnt[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/toggle_rate_pct" type="array">
+      <obj_property name="ElementShortName">toggle_rate_pct[6:0]</obj_property>
+      <obj_property name="ObjectShortName">toggle_rate_pct[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/power_reduction_pct" type="array">
+      <obj_property name="ElementShortName">power_reduction_pct[6:0]</obj_property>
+      <obj_property name="ObjectShortName">power_reduction_pct[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/dbg_shift_en" type="logic">
+      <obj_property name="ElementShortName">dbg_shift_en</obj_property>
+      <obj_property name="ObjectShortName">dbg_shift_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/dbg_capture_en" type="logic">
+      <obj_property name="ElementShortName">dbg_capture_en</obj_property>
+      <obj_property name="ObjectShortName">dbg_capture_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/dbg_scan_in" type="array">
+      <obj_property name="ElementShortName">dbg_scan_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_scan_in[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/dbg_first_cell" type="array">
+      <obj_property name="ElementShortName">dbg_first_cell[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_first_cell[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/dbg_toggle" type="array">
+      <obj_property name="ElementShortName">dbg_toggle[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_toggle[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/CHAIN_LEN" type="other">
+      <obj_property name="ElementShortName">CHAIN_LEN</obj_property>
+      <obj_property name="ObjectShortName">CHAIN_LEN</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/NPAT" type="other">
+      <obj_property name="ElementShortName">NPAT</obj_property>
+      <obj_property name="ObjectShortName">NPAT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/T_CLK" type="other">
+      <obj_property name="ElementShortName">T_CLK</obj_property>
+      <obj_property name="ObjectShortName">T_CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lbist_v2/THR_LIST" type="array">
+      <obj_property name="ElementShortName">THR_LIST[0:5]</obj_property>
+      <obj_property name="ObjectShortName">THR_LIST[0:5]</obj_property>
+   </wvobject>
+</wave_config>
